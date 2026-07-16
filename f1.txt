@@ -2,4 +2,4 @@ hi
 hello world
 hi
 
-I doenloaded and added this line from dharani's repo
+I downloaded and added this line from dharani's repo
